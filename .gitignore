@@ -1,0 +1,17 @@
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit local credentials/secrets
+*.env
+.env
+*credential*
+*credentials*
+*secret*
+*token*
+*funnels - *.txt
+
+# Local logs/backups
+clickfunnels_backups/
