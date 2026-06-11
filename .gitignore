@@ -4,14 +4,23 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Never commit local credentials/secrets
-*.env
+# Credentials/secrets - never commit
 .env
+*.env
 *credential*
 *credentials*
 *secret*
 *token*
 *funnels - *.txt
 
-# Local logs/backups
+# Local operational noise
 clickfunnels_backups/
+*.backup-*
+*.bak
+*.tmp
+
+# Dependency/build caches
+node_modules/
+dist/
+build/
+.cache/

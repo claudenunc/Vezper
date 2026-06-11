@@ -1,0 +1,61 @@
+{
+  "updated_at_utc": "2026-06-11T19:07:19.005156Z",
+  "workspace": {
+    "id": 468825,
+    "subdomain": "nathanmichelsteamwo215b3",
+    "team_id": 443872
+  },
+  "funnel": {
+    "id": 947654,
+    "public_id": "JVyvml",
+    "name": "Vesper Founding Members"
+  },
+  "page": {
+    "id": 24430222,
+    "public_id": "ynVWZM",
+    "name": "VEZPER — Founding Kit Premium",
+    "seo_title": "VEZPER — Before the distance becomes normal",
+    "seo_description": "A monthly sealed ritual for couples who want to protect their connection before life turns it into background noise. Includes the Digital Prologue Ritual immedi",
+    "type": "funnel_page",
+    "current_path": "/reserve--81911",
+    "url": "https://nathanmichelsteamwo215b3.myclickfunnels.com/reserve--81911",
+    "updated_at": "2026-06-11T19:06:12.654Z"
+  },
+  "show_page_step": {
+    "id": 2993978,
+    "public_id": "xonQNR",
+    "name": "VEZPER — Founding Kit Premium",
+    "current_path": "/reserve",
+    "products": []
+  },
+  "markup_checks": {
+    "Before the distance becomes normal": 1,
+    "Digital Prologue Ritual": 5,
+    "Archival Registry": 4,
+    "VEZPER": 9,
+    "Vesper": 0
+  },
+  "public_verification": {
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/reserve--81911": {
+      "status": 200,
+      "bytes": 4240908,
+      "contains_before_distance": true,
+      "contains_digital_prologue": true,
+      "contains_archival_registry": true,
+      "old_open_it_together_count": 0,
+      "image_tag_count": 5,
+      "data_image_count": 5
+    },
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/reserve": {
+      "status": 200,
+      "bytes": 4248143,
+      "contains_before_distance": true,
+      "contains_digital_prologue": true,
+      "contains_archival_registry": true,
+      "old_open_it_together_count": 0,
+      "image_tag_count": 5,
+      "data_image_count": 5
+    }
+  },
+  "backup_dir": "C:\\Users\\natej\\OneDrive\\Desktop\\In Jesus Name We Pray\\AetherKin Unc\\Vezper\\3_Web_Assets_and_Code\\clickfunnels_backups"
+}

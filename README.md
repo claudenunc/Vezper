@@ -1,22 +1,55 @@
-# Vezper
+# VEZPER
 
-VEZPER landing page for the founding kit reservation funnel.
+VEZPER is a founding-member landing page and funnel package for a monthly sealed ritual for couples: one physical mission, one quiet evening, and one private archive of what the couple chooses to preserve.
 
-## Files
+## Repository Map
 
-- `index.html` — normal website version. Uses relative image paths like `assets/vezper-kit-clean.jpg`.
-- `assets/` — all images required by `index.html`.
-- `clickfunnels-inline.html` — ClickFunnels-friendly HTML with images embedded as `data:image/...;base64,...` so it does not depend on your local computer.
-- `clickfunnels-customhtml-pml.xml` — ClickFunnels Custom HTML/PML version used for API publishing.
+```text
+.
+├── site/
+│   ├── index.html              # Normal website version
+│   └── assets/                 # Images used by site/index.html
+├── clickfunnels/
+│   ├── inline-custom-html.html  # Pasteable HTML with images embedded as base64 data URIs
+│   └── customhtml-pml.xml      # ClickFunnels Custom HTML/PML package used by API publishing
+├── docs/
+│   ├── landing-page-strategy-and-copy.md
+│   ├── example-mission-and-book.md
+│   ├── growth-marketer-ux-arc.md
+│   ├── original-task.md
+│   ├── walkthrough.md
+│   └── local-agents.md
+└── operations/
+    ├── README.md
+    └── clickfunnels-correct-account-update.json
+```
 
-## Important image note
+## What to Use
 
-`index.html` does not pull images from Nathan's local computer once it is on GitHub or a web host. It references `assets/...`, meaning the browser looks for an `assets` folder next to the HTML file on the same web server.
+### For GitHub / a normal web host
 
-For ClickFunnels, plain `src="assets/..."` images usually will not work unless those image files are also uploaded to ClickFunnels or hosted publicly and the `src` values are changed to full URLs.
+Use `site/index.html` and keep the `site/assets/` folder beside it. The HTML references images like this:
 
-Use one of these approaches:
+```html
+<img src="assets/vezper-kit-clean.jpg">
+```
 
-1. Recommended for quick ClickFunnels custom HTML: paste/use `clickfunnels-inline.html`, where images are embedded directly in the HTML.
-2. Recommended for production: upload images to ClickFunnels assets/CDN, then replace every `assets/...` src in `index.html` with the ClickFunnels-hosted image URL.
-3. For GitHub Pages: keep `index.html` and `assets/` together in this repo; the relative paths will work.
+That means the browser looks for an `assets` folder next to `index.html` on the same web server. It does not pull from Nathan's local computer once uploaded.
+
+### For ClickFunnels
+
+ClickFunnels will not automatically know about local files like `assets/vezper-kit-clean.jpg`. Use one of these approaches:
+
+1. Fastest: paste/use `clickfunnels/inline-custom-html.html`. Its images are embedded directly in the HTML as `data:image/...;base64,...`.
+2. Production-clean: upload the images in `site/assets/` to ClickFunnels or another CDN, then replace every `assets/...` path in `site/index.html` with the public image URL.
+3. API/PML route: use `clickfunnels/customhtml-pml.xml`, which is the package used for the current ClickFunnels API publish.
+
+## Current Correct ClickFunnels Funnel
+
+- Workspace/subdomain: `nathanmichelsteamwo215b3`
+- Funnel: `Vesper Founding Members`
+- Public path: `https://nathanmichelsteamwo215b3.myclickfunnels.com/reserve`
+
+## Security / Exclusions
+
+This repo intentionally excludes local credentials, token text files, backups, and large historical archive folders. The goal is to keep the public repo clean, navigable, and safe.
