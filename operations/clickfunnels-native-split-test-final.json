@@ -1,0 +1,220 @@
+{
+  "created_at": "2026-06-12T00:05:51.586257+00:00",
+  "workspace": {
+    "id": 468825,
+    "subdomain": "nathanmichelsteamwo215b3"
+  },
+  "funnel": {
+    "id": 949272,
+    "public_id": "YrMeeK",
+    "workspace_id": 468825,
+    "name": "VEZPER Split Test",
+    "archived": false,
+    "current_path": "/vezper-split-test",
+    "live_mode": true,
+    "domain_id": null,
+    "favicon_image_id": null,
+    "created_at": "2026-06-12T00:05:41.189Z",
+    "updated_at": "2026-06-12T00:05:41.353Z",
+    "tags": []
+  },
+  "pages": {
+    "A": {
+      "id": 24479436,
+      "public_id": "MDVvyL",
+      "workspace_id": 468825,
+      "name": "VEZPER A — Dark Premium",
+      "description": null,
+      "theme_id": null,
+      "seo_title": "VEZPER — Before the distance becomes normal",
+      "seo_description": "A monthly sealed ritual for couples who want to protect their connection before life turns it into background noise.",
+      "seo_index": false,
+      "created_at": "2026-06-12T00:05:45.236Z",
+      "updated_at": "2026-06-12T00:05:46.049Z",
+      "type": "funnel_page",
+      "current_path": "/vezper-a-dark-premium--0dc9f",
+      "url": "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-a-dark-premium--0dc9f",
+      "show_page_step": {
+        "id": 3000088,
+        "public_id": "VwkqQR",
+        "name": "VEZPER A — Dark Premium",
+        "current_path": "/vezper-a-dark-premium--38352",
+        "products": []
+      },
+      "funnel": {
+        "id": 949272,
+        "public_id": "YrMeeK",
+        "name": "VEZPER Split Test"
+      }
+    },
+    "B": {
+      "id": 24479437,
+      "public_id": "kvbrEq",
+      "workspace_id": 468825,
+      "name": "VEZPER B — Slow Luxury",
+      "description": null,
+      "theme_id": null,
+      "seo_title": "VEZPER — Open it slowly. Keep it forever",
+      "seo_description": "A slow luxury ritual for couples who want memory to feel physical again.",
+      "seo_index": false,
+      "created_at": "2026-06-12T00:05:50.280Z",
+      "updated_at": "2026-06-12T00:05:50.345Z",
+      "type": "landing_page",
+      "current_path": "/vezper-b-slow-luxury--59680",
+      "url": "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-b-slow-luxury--59680",
+      "show_page_step": null,
+      "funnel": null
+    }
+  },
+  "split": {
+    "ok": true,
+    "status": 201,
+    "body": {
+      "id": 8610696,
+      "public_id": "dBQWKy",
+      "funnel": {
+        "id": 949272,
+        "public_id": "YrMeeK",
+        "name": "VEZPER Split Test"
+      },
+      "variants": [
+        {
+          "show_page_step": {
+            "id": 3000088,
+            "public_id": "VwkqQR",
+            "name": "VEZPER A — Dark Premium",
+            "current_path": "/vezper-a-dark-premium--38352"
+          },
+          "page": {
+            "id": 24479436,
+            "public_id": "MDVvyL",
+            "name": "VEZPER A — Dark Premium"
+          },
+          "weight": 50
+        },
+        {
+          "show_page_step": {
+            "id": 3000089,
+            "public_id": "bkBOnq",
+            "name": "VEZPER B — Slow Luxury",
+            "current_path": "/vezper-b-slow-luxury--59680--50cbb"
+          },
+          "page": {
+            "id": 24479437,
+            "public_id": "kvbrEq",
+            "name": "VEZPER B — Slow Luxury"
+          },
+          "weight": 50
+        }
+      ],
+      "created_at": "2026-06-12T00:05:52.024Z",
+      "updated_at": "2026-06-12T00:05:52.038Z"
+    }
+  },
+  "old_scratch_patch": {
+    "ok": true,
+    "status": 200,
+    "body": {
+      "id": 949269,
+      "public_id": "NvPrrV",
+      "workspace_id": 468825,
+      "name": "ARCHIVE — VEZPER Split Test Setup Scratch",
+      "archived": false,
+      "current_path": "/vezper-split-test-premium-vs-slow-luxury-20260611-1901",
+      "live_mode": true,
+      "domain_id": null,
+      "favicon_image_id": null,
+      "created_at": "2026-06-12T00:02:01.426Z",
+      "updated_at": "2026-06-12T00:05:40.716Z",
+      "tags": []
+    }
+  },
+  "verified_at": "2026-06-12T00:06:44.444630+00:00",
+  "public_verification": {
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-split-test": {
+      "status": 200,
+      "bytes": 4260431,
+      "has_a": true,
+      "has_b": false,
+      "has_vezper": true,
+      "has_data_images": 5
+    },
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-a-dark-premium--0dc9f": {
+      "status": 200,
+      "bytes": 4253029,
+      "has_a": true,
+      "has_b": false,
+      "has_vezper": true,
+      "has_data_images": 5
+    },
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-b-slow-luxury--59680": {
+      "status": 200,
+      "bytes": 4252861,
+      "has_a": false,
+      "has_b": true,
+      "has_vezper": true,
+      "has_data_images": 5
+    },
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-a-dark-premium--38352": {
+      "status": 200,
+      "bytes": 4260285,
+      "has_a": true,
+      "has_b": false,
+      "has_vezper": true,
+      "has_data_images": 5
+    },
+    "https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-b-slow-luxury--59680--50cbb": {
+      "status": 200,
+      "bytes": 4260138,
+      "has_a": false,
+      "has_b": true,
+      "has_vezper": true,
+      "has_data_images": 5
+    }
+  },
+  "split_list": {
+    "split_test_steps": [
+      {
+        "id": 8610696,
+        "public_id": "dBQWKy",
+        "funnel": {
+          "id": 949272,
+          "public_id": "YrMeeK",
+          "name": "VEZPER Split Test"
+        },
+        "variants": [
+          {
+            "show_page_step": {
+              "id": 3000088,
+              "public_id": "VwkqQR",
+              "name": "VEZPER A — Dark Premium",
+              "current_path": "/vezper-a-dark-premium--38352"
+            },
+            "page": {
+              "id": 24479436,
+              "public_id": "MDVvyL",
+              "name": "VEZPER A — Dark Premium"
+            },
+            "weight": 50
+          },
+          {
+            "show_page_step": {
+              "id": 3000089,
+              "public_id": "bkBOnq",
+              "name": "VEZPER B — Slow Luxury",
+              "current_path": "/vezper-b-slow-luxury--59680--50cbb"
+            },
+            "page": {
+              "id": 24479437,
+              "public_id": "kvbrEq",
+              "name": "VEZPER B — Slow Luxury"
+            },
+            "weight": 50
+          }
+        ],
+        "created_at": "2026-06-12T00:05:52.024Z",
+        "updated_at": "2026-06-12T00:05:52.450Z"
+      }
+    ]
+  }
+}

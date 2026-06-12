@@ -53,3 +53,17 @@ ClickFunnels will not automatically know about local files like `assets/vezper-k
 ## Security / Exclusions
 
 This repo intentionally excludes local credentials, token text files, backups, and large historical archive folders. The goal is to keep the public repo clean, navigable, and safe.
+
+## Native ClickFunnels Split Test
+
+A native ClickFunnels split-test funnel has been created in the correct workspace.
+
+- Funnel name: `VEZPER Split Test`
+- Funnel public id: `YrMeeK`
+- Root split-test URL: `https://nathanmichelsteamwo215b3.myclickfunnels.com/vezper-split-test`
+- Variant A: `VEZPER A — Dark Premium`
+- Variant B: `VEZPER B — Slow Luxury`
+- Traffic weighting: `50 / 50`
+
+Variant source files live in `clickfunnels/split-test/`.
+
